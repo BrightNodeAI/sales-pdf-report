@@ -16,11 +16,6 @@ Built with Python, ReportLab, Matplotlib, and Pandas.
 ![CSV Cleaner GUI](PDF_Report_Generator_2.png)
 ![CSV Cleaner GUI](PDF_Report_Generator_3.png)
 
-
-## Screenshot
-
-Add a screenshot of the generated PDF here after running the app.
-
 ---
 
 ## What It Does
