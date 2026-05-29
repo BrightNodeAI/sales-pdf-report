@@ -10,6 +10,12 @@ Built with Python, ReportLab, Matplotlib, and Pandas.
 ![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat)
 
 ---
+## Screenshot
+
+![CSV Cleaner GUI](PDF_Report_Generator_1.png)
+![CSV Cleaner GUI](PDF_Report_Generator_2.png)
+![CSV Cleaner GUI](PDF_Report_Generator_3.png)
+
 
 ## Screenshot
 
